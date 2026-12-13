@@ -19,8 +19,8 @@
 class Developer {
   constructor() {
     this.name = "Waleed Khan";
-    this.role = "Full Stack Engineer";
-    this.stack = ["MERN", "PostgreSQL", "Next.js"];
+    this.role = "Full Stack Engineer/Hybrid Developer";
+    this.stack = ["MERN", "TypeScript", "PostgreSQL", "Next.js", "Nest.js", "React Native"];
     this.focus = ["Scalable Systems", "Backend Architecture", "Performance"];
   }
 
